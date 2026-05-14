@@ -1,4 +1,4 @@
-## Hi there 👋
+## There will be links to my completed projects along with a brief overview of each.
 
 <!--
 **MStarostin/MStarostin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
